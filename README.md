@@ -84,8 +84,8 @@ samrakshyan = {
 | 2025 | 🎮 Built Soulcord Autocatcher |
 | 2026 | 📚 Learning Python + Machine Learning |
 | 2026 | 🗣️ IELTS preparation + applying to Australian universities |
-| 2027 | 🎓 Start Bachelor of CS + Business in Australia |
-| 2031 | 💼 ML Engineer / AI Product Manager — AUD 120,000–200,000/yr |
+| 2027 | 🎓 Start Bachelor of CS  |
+| 2031 | 💼 ML Engineer / AI Product Manager |
 
 ---
 
