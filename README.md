@@ -1,33 +1,61 @@
-<!-- Animated Wave Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180§ion=header&text=Samrakshyan%20Khadka&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20in%20Training%20%7C%20Robotics%20%26%20Systems%20Builder&descAlignY=60&descSize=16" width="100%"/>
-</div>
+# Hi there, I'm Samrakshyan Khadka 👋
 
-<!-- Animated Typing Subtitle -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=650&lines=Building+Machine+Learning+%26+Data+Science+Pipelines;Engineering+Real-Time+Embedded+%26+PID+Systems;B.Sc.+CSIT+Undergraduate+%7C+Aspiring+AI%2FML+Engineer;Open+to+Research%2C+Internships+%26+Collaborations" alt="Typing SVG" />
-  </a>
-</div>
+**B.Sc. CSIT Undergraduate** • **Aspiring AI/ML Engineer** • **Robotics & Systems Builder**  
+📍 Bhaktapur / Kathmandu, Nepal • Targeting CS / AI in Australia
 
-<!-- Profile Views & Quick Links -->
-<div align="center">
-  <a href="https://github.com/Sam-kdk"><img src="https://komarev.com/ghpvc/?username=Sam-kdk&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/></a>
-  <a href="https://github.com/Sam-kdk?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Sam--kdk-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-  <a href="mailto:samrakshyankhadka@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</div>
+[![Profile Views](https://komarev.com/ghpvc/?username=Sam-kdk&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/Sam-kdk)
+[![GitHub](https://img.shields.io/badge/GitHub-Sam--kdk-181717?style=flat-square&logo=github)](https://github.com/Sam-kdk)
 
 ---
 
 ### 👨‍💻 About Me
 
-```json
-{
-  "name": "Samrakshyan Khadka",
-  "location": "Bhaktapur / Kathmandu, Nepal 🇳🇵",
-  "education": "B.Sc. CSIT Undergraduate — Targeting Australia CS/AI Transfer 🇦🇺",
-  "focus_areas": ["Machine Learning", "Data Analysis", "Control Systems", "Automation"],
-  "current_stack": ["Python", "Scikit-Learn", "Pandas", "NumPy", "C/C++", "C#"],
-  "fun_fact": "Built a real-time self-balancing PID robot before finishing high school"
-}
-🛠️ Tech Stack & ToolsLanguagesAI, Data Science & MLHardware, Frameworks & Dev Tools🚀 Featured Engineering Projects⚖️ Self-Balancing PID PlatformReal-time closed-loop feedback system stabilizing a ball on a tilting platform via ultrasonic sensing and servo actuation.Implemented full PID control with anti-windup integral protection and live Serial Monitor telemetry.Achieved < 2mm steady-state error from target setpoint.⚡ Multithreaded Screen Automation EngineHigh-efficiency Windows WPF background automation utility built in C#/.NET.Uses real-time screen state detection, asynchronous worker threads, and low-level input simulation with minimal CPU overhead.Includes live telemetry tracking session runtime, events, and success rate.📊 GitHub Analytics & Streak🗺️ Roadmap & MilestonesYearMilestoneFocus2025🎓 Completed Grade 12 Science (GPA 3.39) & Built PID RobotEmbedded Systems & C++2026💻 Enrolled in B.Sc. CSIT & Building ML/Data PortfolioPython, Pandas, Scikit-Learn2027✈️ International CS / AI Credit Transfer (Australia)Applied Machine Learning2031🤖 AI / ML Engineer & Data Systems ArchitectProduction AI Systems
+- 🎓 Studying **B.Sc. CSIT** and building a foundation in **Machine Learning, Data Science, and C/C++/C#**
+- 🤖 Built a **Self-Balancing PID Platform** in C++ on Arduino (`< 2mm` steady-state error) and a **Multithreaded Screen Automation Engine** in C#/.NET WPF
+- 🎯 Long-term goal: **AI / ML Engineer** & **Data Analyst**
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages:**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Data & Machine Learning:**  
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
+**Tools & Platforms:**  
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+### 🚀 Featured Projects
+
+#### [Self-Balancing PID Platform](https://github.com/Sam-kdk/Self-Balancing-PID-Platform) `C++` `Arduino`
+- Real-time closed-loop feedback system stabilizing a ball on a tilting platform using an ultrasonic sensor and servo motor.
+- Implemented a **PID controller with anti-windup protection** and live Serial Monitor tuning, achieving **< 2mm steady-state error**.
+
+#### [Soulcord Autocatcher](https://github.com/Sam-kdk/Soulcord-Autocatcher) `C#` `.NET WPF`
+- Multithreaded Windows WPF desktop application for automated screen detection and input simulation with low CPU usage.
+- Tracks live session runtime, events, and statistics cleanly in the UI.
+
+---
+
+### 🗺️ Roadmap
+
+| Period | Milestone |
+| :--- | :--- |
+| **2025** | Completed Grade 12 Science (GPA 3.39) • Built Self-Balancing PID Platform & C# WPF tools |
+| **2026** | B.Sc. CSIT coursework • Python, Pandas, NumPy & Scikit-Learn ML projects |
+| **2027+** | University transfer in Australia • Applied AI / ML & Data Engineering |
