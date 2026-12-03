@@ -1,111 +1,32 @@
-# Hi there, I'm Samrakshyan Khadka 👋
+<!-- Animated Wave Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180§ion=header&text=Samrakshyan%20Khadka&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20in%20Training%20%7C%20Robotics%20%26%20Systems%20Builder&descAlignY=60&descSize=16" width="100%"/>
+</div>
 
-**Coder · Robotics Enthusiast · Aspiring AI/ML Engineer**
+<!-- Animated Typing Subtitle -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=650&lines=Building+Machine+Learning+%26+Data+Science+Pipelines;Engineering+Real-Time+Embedded+%26+PID+Systems;B.Sc.+CSIT+Undergraduate+%7C+Aspiring+AI%2FML+Engineer;Open+to+Research%2C+Internships+%26+Collaborations" alt="Typing SVG" />
+  </a>
+</div>
 
-📍 Kathmandu, Nepal — on my way to Australia 🇦🇺
+<!-- Profile Views & Quick Links -->
+<div align="center">
+  <a href="https://github.com/Sam-kdk"><img src="https://komarev.com/ghpvc/?username=Sam-kdk&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/></a>
+  <a href="https://github.com/Sam-kdk?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Sam--kdk-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+  <a href="mailto:samrakshyankhadka@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</div>
 
 ---
 
-## 🧠 About Me
+### 👨‍💻 About Me
 
-```python
-samrakshyan = {
-    "name"      : "Samrakshyan Khadka",
-    "location"  : "Kathmandu, Nepal",
-    "goal"      : "Study AI/ML + Business",
-    "interests" : ["Machine Learning", "Robotics", "Control Systems", "Data Science"],
-    "currently" : "Building my AI/ML portfolio & preparing for university",
-    "fun_fact"  : "I built a self-balancing robot before finishing high school"
+```json
+{
+  "name": "Samrakshyan Khadka",
+  "location": "Bhaktapur / Kathmandu, Nepal 🇳🇵",
+  "education": "B.Sc. CSIT Undergraduate — Targeting Australia CS/AI Transfer 🇦🇺",
+  "focus_areas": ["Machine Learning", "Data Analysis", "Control Systems", "Automation"],
+  "current_stack": ["Python", "Scikit-Learn", "Pandas", "NumPy", "C/C++", "C#"],
+  "fun_fact": "Built a real-time self-balancing PID robot before finishing high school"
 }
-```
-
----
-
-## 🛠️ Skills & Tools
-
-**Languages**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Hardware & Platforms**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-**Currently Learning**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 [Self-Balancing PID Platform](https://github.com/Sam-kdk/Self-Balancing-PID-Platform)
-
-> A real-time feedback control system that keeps a ball balanced on a tilting platform using a PID controller, HC-SR04 ultrasonic sensor, and servo motor — all running on Arduino.
-
-- ⚙️ Built with: `C++` `Arduino` `PID Control` `HC-SR04` `Servo Motor`
-- 📐 Implements full PID algorithm with anti-windup integral protection
-- 📊 Live Serial Monitor output for real-time PID tuning and debugging
-- 🎯 Achieves < 2mm steady-state error from setpoint
-
----
-
-### 🎮 [Soulcord Autocatcher](https://github.com/Sam-kdk/Soulcord-Autocatcher)
-
-> A background automation tool built in C#/.NET that automatically catches Pokemon, handling repetitive tasks so players can focus on strategy and gameplay.
-
-- ⚙️ Built with: `C#` `.NET` `WPF` `Multithreading` `Automation`
-- 🔄 Runs continuously with minimal CPU usage
-- 📊 Live session stats — tracks catches, encounters, and runtime
-- ⚡ Real-time screen detection and input simulation
-
----
-
-## 📊 GitHub Stats
-
-![Samrakshyan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sam-kdk&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sam-kdk&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🗺️ My Journey
-
-| Year | Milestone |
-|------|-----------|
-| 2025 | 🎓 Grade 12 completed with A grade |
-| 2025 | 🤖 Built Self-Balancing PID Platform |
-| 2025 | 🎮 Built Soulcord Autocatcher |
-| 2026 | 📚 Learning Python + Machine Learning |
-| 2026 | 🗣️ IELTS preparation + applying to Australian universities |
-| 2027 | 🎓 Start Bachelor of CS  |
-| 2031 | 💼 ML Engineer / AI Product Manager |
-
----
-
-## 📚 Currently Learning
-
-- 🐍 Python for Data Science and Machine Learning
-- 🤖 Scikit-learn — building my first ML models
-- 📊 Pandas and NumPy for data analysis
-- 🧠 Andrew Ng's Machine Learning course on Coursera
-- 🗂️ Kaggle — exploring datasets and competitions
-
----
-
-## 🤝 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-Sam--kdk-181717?style=for-the-badge&logo=github)](https://github.com/Sam-kdk)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com)
-
-*Open to collaborations, project ideas, and connecting with fellow developers!*
-
----
-
-⭐ *If you find my projects interesting, drop a star — it means a lot!* ⭐
